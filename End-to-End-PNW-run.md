@@ -23,13 +23,15 @@ Install netcdf4
 # SUMMA
 
 Variables of interest:
-* pptrate
-* airtemp
-* scalarRainPlusMelt
-* scalarSWE
-* averageInstantRunoff
-* scalarTotalSoilWat
-* hruId
+```
+pptrate
+airtemp
+scalarRainPlusMelt
+scalarSWE
+averageInstantRunoff
+scalarTotalSoilWat
+hruId
+```
 
 # MizuRoute
 # Plotting
