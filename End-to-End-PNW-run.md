@@ -1,6 +1,7 @@
 # Grid2Poly tools
 * Forcing data for MetSim created by `/home/andywood/proj/overtheloop/scripts/ens_forc/grid2polyhome/andywood/proj/overtheloop/scripts/ens_forc/grid2poly/poly2poly.map_timeseries.py`
 * Create a SWE field in `ncap2 -s "swe=prcp*0" INFILE OUTFILE`
+* Check if both have same HRU set
 
 # MetSim
 
@@ -16,8 +17,8 @@ Install netcdf4
 		- conda config --add channels conda-forge 
 		- conda install netcdf4
 ```
-
-
+* Run `ms configfile -v -n 4`
+* Convert dimension name, units etc. to what is required by SUMMA using this script: `modifyspinupforcing_3H.py`
 
 # SUMMA
 
