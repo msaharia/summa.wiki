@@ -33,8 +33,8 @@ scalarTotalSoilWat
 hruId
 ```
 * Make on `develop` branch with following config:
-  * 7 year retro run: `20100601:00:00-20161231:21:00` using `./bin/summa.exe -g 1 50 -r e -m SUMMAFILEMANAGER`
-  *
+* 7 year retro run: `20100601:00:00-20161231:21:00` using `./bin/summa.exe -g 1 50 -r e -m SUMMAFILEMANAGER`
+* Create job scripts using: `cheyenne_job_creator.R`
 
 
 # MizuRoute
