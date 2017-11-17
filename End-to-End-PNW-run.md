@@ -32,6 +32,10 @@ averageInstantRunoff
 scalarTotalSoilWat
 hruId
 ```
+* Make on `develop` branch with following config:
+  * 7 year retro run: `20100601:00:00-20161231:21:00` using `./bin/summa.exe -g 1 50 -r e -m SUMMAFILEMANAGER`
+  *
+
 
 # MizuRoute
 # Plotting
