@@ -32,10 +32,9 @@ averageInstantRunoff
 scalarTotalSoilWat
 hruId
 ```
-* Make on `develop` branch with following config:
-* 7 year retro run: `20100601:00:00-20161231:21:00` using `./bin/summa.exe -g 1 50 -r e -m SUMMAFILEMANAGER`
-* Create job scripts using: `cheyenne_job_creator.R`
-
+* Edit the time period in the decisions file: `summa_zDecisions_PNW.txt`
+* Insert the filename produced by MetSim in this file: `summa_zForcingFileList`
+* Give it an Initia 
 
 # MizuRoute
 # Plotting
