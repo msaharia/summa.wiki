@@ -37,4 +37,10 @@ hruId
 * Give it an Initia 
 
 # MizuRoute
+* `git clone https://github.com/nmizukami/mizuRoute.git`
+* build the `feature/generic_ncread` branch
+* Put the Network topology file for PNW in `route/ancillary_data`: `Network_Topology_Region17_2016_03_21_mod.nc`
+* 
+
+
 # Plotting
