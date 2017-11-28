@@ -40,7 +40,13 @@ hruId
 * `git clone https://github.com/nmizukami/mizuRoute.git`
 * build the `feature/generic_ncread` branch
 * Put the Network topology file for PNW in `route/ancillary_data`: `Network_Topology_Region17_2016_03_21_mod.nc`
-* 
+* Create a control file by using `
 
 
 # Plotting
+* Start an iPython notebook for R:
+  * `qinteractive -l select=2:ncpus=10:mpiprocs=10`
+  * `module load R`
+  * `module load spyder`
+  * `start-notebook`
+  * Follow `ssh` instructions on desktop
