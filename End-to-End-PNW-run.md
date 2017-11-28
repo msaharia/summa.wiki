@@ -46,7 +46,7 @@ hruId
 # Plotting
 * Start an iPython notebook for R:
   * `qinteractive -l select=1:ncpus=36:mpiprocs=36`
-  * `module load R`
+  * `module load python`
   * `module load spyder`
   * `start-notebook`
   * Follow `ssh` instructions on desktop
