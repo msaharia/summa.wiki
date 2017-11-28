@@ -49,4 +49,5 @@ hruId
   * `module load python`
   * `module load spyder`
   * `start-notebook`
+  * kill past jobs for ports:  `lsof -ti:8888 | xargs kill -9`
   * Follow `ssh` instructions on desktop
