@@ -11,14 +11,22 @@ $ git clone https://github.com/UW-Hydro/MetSim.git
 $ cd MetSim
 $ python setup.py install
 $ py.test --verbose
+* unset LD_LIBRARY_PATH (If you see an error in Cheyenne)
 ```
 ```
 Install netcdf4
 		- conda config --add channels conda-forge 
 		- conda install netcdf4
 ```
+
 * Run `ms configfile -v -n 4`
 * Convert dimension name, units etc. to what is required by SUMMA using this script: `modifyspinupforcing_3H.py`
+
+## Retro run (2010-2016)
+* Put `ens_forc.PNW.GF.2010-2016.001.nc` in `MetSim/PNW/input/retro`
+* Prepare config file
+* Point output to `MetSim/PNW/output/retro`
+* 
 
 # SUMMA
 
