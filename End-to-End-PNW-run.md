@@ -20,7 +20,7 @@ Install netcdf4
 ```
 
 * Run `ms configfile -v -n 4`
-* Convert dimension name, units etc. to what is required by SUMMA using this script: `modifyspinupforcing_3H.py`
+* Convert dimension name, units etc. to what is required by SUMMA using this script: `/MetSim4SUMMA.py /glade/p/work/manab/SHARP/MetSim/PNW/output/spinup/20170101_20171127/spinup_total.nc`
 
 ## Retro run (2010-2016)
 * Put `ens_forc.PNW.GF.2010-2016.001.nc` in `MetSim/PNW/input/retro`
