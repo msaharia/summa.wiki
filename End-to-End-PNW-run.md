@@ -27,7 +27,8 @@ Install netcdf4
 * 90 days spin-up from the same file
 * Output: `/glade/p/work/manab/fcast/MetSim/PNW/spinupforcing/20100601_20161231_3H`
 
-
+## Modify the MetSim output for SUMMA 
+* `/glade/p/work/manab/fcast/MetSim/PNW/modifyspinupforcing_3H.py`
 
 * Convert dimension name, units etc. to what is required by SUMMA using this script: `/MetSim4SUMMA.py /glade/p/work/manab/SHARP/MetSim/PNW/output/spinup/20170101_20171127/spinup_total.nc`
 
