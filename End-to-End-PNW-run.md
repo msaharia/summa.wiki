@@ -22,10 +22,10 @@ Install netcdf4
 * Run `ms configfile -v -n 4`
 
 ## Spin-up run
-* Forcing file: `/glade/p/work/manab/fcast/MetSim/PNW/ensforcing20102016/ens_forc.PNW.GF.2010-2016.001.nc`
-* Config file = `/glade/p/work/manab/fcast/MetSim/PNW/config/PNW_spinup_20100601_20161231_3H.conf`
+* Forcing: `/glade/p/work/manab/fcast/MetSim/PNW/ensforcing20102016/ens_forc.PNW.GF.2010-2016.001.nc`
+* Config: `/glade/p/work/manab/fcast/MetSim/PNW/config/PNW_spinup_20100601_20161231_3H.conf`
 * 90 days spin-up from the same file
-* Output in this folder = `/glade/p/work/manab/fcast/MetSim/PNW/spinupforcing/20100601_20161231_3H`
+* Output: `/glade/p/work/manab/fcast/MetSim/PNW/spinupforcing/20100601_20161231_3H`
 
 
 
