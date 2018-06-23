@@ -21,14 +21,14 @@ Install netcdf4
 
 * Run `ms configfile -v -n 4`
 
-## Spin-up run
+### Spin-up run
 * Forcing: `/glade/p/work/manab/fcast/MetSim/PNW/ensforcing20102016/ens_forc.PNW.GF.2010-2016.001.nc`
 * Config: `/glade/p/work/manab/fcast/MetSim/PNW/config/PNW_spinup_20100601_20161231_3H.conf`
 * 90 days spin-up from the same file
 * Output: `/glade/p/work/manab/fcast/MetSim/PNW/spinupforcing/20100601_20161231_3H`
 * Submit spin-up run: `/glade/p/work/manab/fcast/MetSim/PNW/metsimpbs.sh`
 
-## Modify the MetSim output for SUMMA 
+### Modify the MetSim output for SUMMA (Change names and convert units)
 * `/glade/p/work/manab/fcast/MetSim/PNW/modifyspinupforcing_3H.py`
 
 * Convert dimension name, units etc. to what is required by SUMMA using this script: `/MetSim4SUMMA.py /glade/p/work/manab/SHARP/MetSim/PNW/output/spinup/20170101_20171127/spinup_total.nc`
