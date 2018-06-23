@@ -26,6 +26,7 @@ Install netcdf4
 * Config: `/glade/p/work/manab/fcast/MetSim/PNW/config/PNW_spinup_20100601_20161231_3H.conf`
 * 90 days spin-up from the same file
 * Output: `/glade/p/work/manab/fcast/MetSim/PNW/spinupforcing/20100601_20161231_3H`
+* Submit spin-up run: `/glade/p/work/manab/fcast/MetSim/PNW/metsimpbs.sh`
 
 ## Modify the MetSim output for SUMMA 
 * `/glade/p/work/manab/fcast/MetSim/PNW/modifyspinupforcing_3H.py`
