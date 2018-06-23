@@ -47,13 +47,13 @@ hruId
 ```
 * Edit the time period in the decisions file: `summa_zDecisions_PNW.txt`
 * Insert the filename produced by MetSim in this file: `summa_zForcingFileList`
-* Give it an Initia 
+* Create joblists and pbsscripts for entire PNW region using: 
 
 # MizuRoute
 * `git clone https://github.com/nmizukami/mizuRoute.git`
 * build the `feature/generic_ncread` branch
 * Put the Network topology file for PNW in `route/ancillary_data`: `Network_Topology_Region17_2016_03_21_mod.nc`
-* Create a control file by using `
+* Create a control file by using `/glade/p/work/manab/fcast/luit/cheyenneSummaJob.py`
 
 
 # Plotting
